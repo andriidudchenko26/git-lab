@@ -15,5 +15,4 @@ int main() {
 		i++;
 	}
 	printf("Count: %d\n", low);
-	return 0;
 }
